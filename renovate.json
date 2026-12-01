@@ -60,6 +60,12 @@
       "matchPackageNames": ["typescript"],
       "matchUpdateTypes": ["major"],
       "enabled": false
+    },
+    {
+      "description": "Digest updates have no release timestamp, which keeps minimumReleaseAge pending",
+      "matchManagers": ["github-actions"],
+      "matchUpdateTypes": ["digest", "pin", "pinDigest"],
+      "minimumReleaseAge": null
     }
   ],
   "schedule": ["before 6am on monday"],
