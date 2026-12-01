@@ -38,6 +38,7 @@ The extension should be installed in Vicinae's extension directory.
 ### Extension Preferences
 
 Before using the extension, make sure to configure the following preferences:
+
 - **Tabctl Executable**: The path to the `tabctl` executable. You can find it by running `which tabctl` in your terminal. By default, it is set to `/usr/local/bin/tabctl`.
 
 ## Development
