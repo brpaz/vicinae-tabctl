@@ -45,7 +45,7 @@
     "execa": "^10.0.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.11",
     "@types/react": "19.3.3",
     "typescript": "5.9.3"
   }
